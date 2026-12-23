@@ -1,0 +1,7 @@
+Upper.parts {T u C : ℕ} (ht : 729 ∣ T) (hc : 2 * C + 4 * u = T + 1)
+  (hu : u % 729 = 20 ∨ u % 729 = 142 ∨ u % 729 = 412) :
+  u % 729 = 20 ∧ ¬3 ∣ C ∨ u % 729 = 142 ∧ 81 ∣ C ∧ ¬243 ∣ C ∨ u % 729 = 412 ∧ 27 ∣ C ∧ ¬81 ∣ C
+Upper.restricted {T u C : ℕ} (ht : 729 ∣ T) (hc : 2 * C + 4 * u = T + 1)
+  (hu : u % 729 = 20 ∨ u % 729 = 142 ∨ u % 729 = 412) (hd : 3 ∣ C) : (u % 729 = 142 ∨ u % 729 = 412) ∧ 27 ∣ C ∧ ¬243 ∣ C
+'Upper.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]

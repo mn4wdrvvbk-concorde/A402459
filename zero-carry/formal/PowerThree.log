@@ -1,0 +1,7 @@
+PowerThree.exclude {T u x t : ℕ} (ht : T = 3 ^ 3 ^ t) (hu : u < T) (hx : 3 ∣ x)
+  (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1) : u % 3 = 1 ∧ u % 729 ≠ 20
+'PowerThree.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+PowerThree.carry {T u x a b c t : ℕ} (ht : T = 3 ^ 3 ^ t) (h9 : 9 ∣ T) (hu : 10 * u < T) (hx : 3 ∣ x)
+  (ha : a + c + 1 = 2 * u) (hb : u ^ 2 + b + 1 = T * (c + 1)) (hd : ∀ (i : ℕ), a / 3 ^ i % 3 ≤ 1)
+  (he : 2 * x ^ 2 + 2 * (b + T * a) + 1 = T ^ 2) : u % 9 = 7 ∧ (c % 9 = 0 ∨ c % 9 = 1 ∨ c % 9 = 3 ∨ c % 9 = 4)
+'PowerThree.carry' depends on axioms: [propext, Classical.choice, Quot.sound]

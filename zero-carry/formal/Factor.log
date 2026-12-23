@@ -1,0 +1,13 @@
+AuxiliaryFactor.factor {T u x : ℕ} (ht : 1 < T) (ho : T % 2 = 1) (hu : u < T)
+  (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1) :
+  ∃ a b l v,
+    0 < a ∧
+      0 < b ∧
+        a * b = ↑T - ↑u - ↑x ∧
+          l * b - v * a = 1 ∧
+            a * b - 2 * l * v = 2 * ↑u ∧
+              ↑(T / 2) + 1 - 2 * ↑u = l * (b + 2 * v) ∧
+                ↑(T / 2) - 2 * ↑u = v * (a + 2 * l) ∧
+                  (a ^ 2 - 2 * l ^ 2) * (b ^ 2 - 2 * v ^ 2) = 4 * ↑u ^ 2 - 2 ∧
+                    (a ^ 2 - 2 * l ^ 2) * b = 2 * ↑u * a - 2 * l ∧ (a ^ 2 - 2 * l ^ 2) * v = 2 * ↑u * l - a
+'AuxiliaryFactor.factor' depends on axioms: [propext, Classical.choice, Quot.sound]

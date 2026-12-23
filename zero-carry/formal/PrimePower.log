@@ -1,0 +1,8 @@
+PrimePower.blocks {T u x C E l t : ℕ} (hl : Nat.Prime l) (ho : Odd l) (ht : T = 3 ^ l ^ t) (hu : u < T)
+  (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1) (hc : 2 * C + 4 * u = T + 1) (hb : x ^ 2 = C * T + E) :
+  2 * l ∣ x ∧ 4 * l ^ 2 ∣ C ∧ 4 * l ^ 2 ∣ E
+'PrimePower.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimePower.positive {T u x a b c D F l t : ℕ} (hl : Nat.Prime l) (ho : Odd l) (ht : T = 3 ^ l ^ t) (hu : 10 * u < T)
+  (ha : a + c + 1 = 2 * u) (hb : u ^ 2 + b + 1 = T * (c + 1)) (he : 2 * x ^ 2 + 2 * (b + T * a) + 1 = T ^ 2)
+  (hd : 2 * (D + a) + 1 = T) (hf : 2 * (F + b) + 1 = T) : 2 * l ∣ x ∧ c ≡ D [MOD 4 * l ^ 2] ∧ 4 * l ^ 2 ∣ F + c * T
+'PrimePower.positive' depends on axioms: [propext, Classical.choice, Quot.sound]

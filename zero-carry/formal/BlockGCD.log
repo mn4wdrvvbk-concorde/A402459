@@ -1,0 +1,14 @@
+BlockGCD.neighbor {T u x C E : ℕ} (hpos : 1 ≤ C) (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1)
+  (hc : 2 * C + 4 * u = T + 1) (hb : x ^ 2 = C * T + E) :
+  ∃ s, (C - 1).gcd (E + T) = s ^ 2 ∨ (C - 1).gcd (E + T) = 2 * s ^ 2
+'BlockGCD.neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockGCD.blocks {T u x C E : ℕ} (ht : 3 ≤ T) (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1)
+  (hc : 2 * C + 4 * u = T + 1) (hb : x ^ 2 = C * T + E) : ∃ s, C.gcd E = s ^ 2 ∨ C.gcd E = 2 * s ^ 2
+'BlockGCD.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockGCD.cut {n u x : ℕ} (hu : 0 < u) (ht : 10 * u < 3 ^ n) (hs : u ^ 2 < 3 ^ n) (hl : 3 ^ n ≤ 2 * u ^ 2 + 1)
+  (eq : 2 * x ^ 2 + 4 * u * 3 ^ n = (3 ^ n) ^ 2 + 2 * u ^ 2 + 1) :
+  have C := x ^ 2 / 3 ^ n;
+  have E := x ^ 2 % 3 ^ n;
+  (∃ s, C.gcd E = s ^ 2 ∨ C.gcd E = 2 * s ^ 2) ∧
+    ∃ r, (C - 1).gcd (E + 3 ^ n) = r ^ 2 ∨ (C - 1).gcd (E + 3 ^ n) = 2 * r ^ 2
+'BlockGCD.cut' depends on axioms: [propext, Classical.choice, Quot.sound]

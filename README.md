@@ -2,9 +2,13 @@
 
 **23 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
 
+**[Zero carry, block gcds and prime-power half-lengths](zero-carry/README.md)** · [Résumé français](zero-carry/README.fr.md) · [Prior work](zero-carry/PRIOR.md)
+
+For the even zero-carry case R3.H2, the computation now reaches 1,036 ternary digits. Separate Lean proofs constrain both blocks at arbitrary lengths and give stronger congruences for odd prime-power half-lengths. The conjecture remains open.
+
 **[Small carries and two Lean lemmas](small-carries/README.md)** · [Résumé français](small-carries/README.fr.md)
 
-For the carry defined by the half-length split, the new computation excludes odd lengths through 721 and even lengths through 880 when the carry is at most 19. The even zero-carry check reaches 900. These are restricted ranges. The general conjecture remains open. See [prior work and overlaps](small-carries/PRIOR.md).
+For the carry defined by the half-length split, the earlier computation excludes odd lengths through 721 and even lengths through 880 when the carry is at most 19. The even zero-carry check reached 900. These are restricted ranges. The general conjecture remains open. See [prior work and overlaps](small-carries/PRIOR.md).
 
 **[Companion note on runs of ones and carries](carries/README.md)**
 
