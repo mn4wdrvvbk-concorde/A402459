@@ -1,0 +1,135 @@
+4 checked 480 modules 1 left 35
+12 checked 84618 modules 3 left 2396
+24 checked 634576 modules 2 left 21212
+48 checked 7774856 modules 5 left 7651
+240 checked 11044908125 modules 14 left 179
+720 checked 2043198 modules 12 left 87
+1440 checked 16960 modules 3 left 463
+2880 checked 126464 modules 6 left 390
+5760 checked 93072 modules 6 left 121
+5760 40 40 [1, 3, 5]
+120 5 depth 1 visited 15389375 unchanged 40 extra 0
+600 7 depth 1 visited 285135557 unchanged 40 extra 0
+4200 3 depth 1 visited 202311 unchanged 40 extra 0
+12600 3 depth 1 visited 202311 unchanged 40 extra 0
+37800 3 depth 1 visited 202311 unchanged 40 extra 0
+113400 3 depth 1 visited 202311 unchanged 40 extra 0
+340200 3 depth 1 visited 202311 unchanged 40 extra 0
+12600 2 depth 1 visited 7424 unchanged 40 extra 43
+25200 2 depth 2 visited 7872 unchanged 0 extra 3
+1 -2 -2 12598 12599 25198 25199 37798 37799 
+1 25198 -2 -2 -1 12598 12599 37798 37799 
+25201 25198 -2 -2 -1 12598 12599 37798 37799 
+50400 2 depth 3 visited 1280 unchanged 0 extra 0
+25200 2 depth 1 visited 7424 unchanged 40 extra 43
+50400 2 depth 2 visited 7872 unchanged 0 extra 3
+1 -2 -2 25198 25199 50398 50399 75598 75599 
+1 50398 -2 -2 -1 25198 25199 75598 75599 
+50401 50398 -2 -2 -1 25198 25199 75598 75599 
+100800 2 depth 3 visited 1280 unchanged 0 extra 0
+50400 2 depth 1 visited 7424 unchanged 40 extra 43
+100800 2 depth 2 visited 7872 unchanged 0 extra 3
+1 -2 -2 50398 50399 100798 100799 151198 151199 
+1 100798 -2 -2 -1 50398 50399 151198 151199 
+100801 100798 -2 -2 -1 50398 50399 151198 151199 
+201600 2 depth 3 visited 1280 unchanged 0 extra 0
+100800 2 depth 1 visited 7424 unchanged 40 extra 43
+201600 2 depth 2 visited 7872 unchanged 0 extra 4
+1 -2 -2 100798 100799 201598 201599 302398 302399 
+1 201598 -2 -2 -1 100798 100799 302398 302399 
+201601 201598 -2 -2 -1 100798 100799 302398 302399 
+302401 100798 -2 -1 -1 100798 201598 201598 302399 
+403200 2 depth 3 visited 1568 unchanged 0 extra 0
+201600 2 depth 1 visited 7424 unchanged 40 extra 43
+403200 2 depth 2 visited 7872 unchanged 0 extra 3
+1 -2 -2 201598 201599 403198 403199 604798 604799 
+1 403198 -2 -2 -1 201598 201599 604798 604799 
+403201 403198 -2 -2 -1 201598 201599 604798 604799 
+806400 2 depth 3 visited 1280 unchanged 0 extra 0
+403200 2 depth 1 visited 7424 unchanged 40 extra 43
+806400 2 depth 2 visited 7872 unchanged 0 extra 3
+1 -2 -2 403198 403199 806398 806399 1209598 1209599 
+1 806398 -2 -2 -1 403198 403199 1209598 1209599 
+806401 806398 -2 -2 -1 403198 403199 1209598 1209599 
+1612800 2 depth 3 visited 1280 unchanged 0 extra 0
+806400 2 depth 1 visited 7424 unchanged 40 extra 43
+1612800 2 depth 2 visited 7872 unchanged 0 extra 29
+3225600 2 depth 3 visited 6128 unchanged 0 extra 0
+1612800 2 depth 1 visited 7424 unchanged 40 extra 49
+3225600 2 depth 2 visited 9280 unchanged 0 extra 3
+1 -2 -2 1612798 1612799 3225598 3225599 4838398 4838399 
+1 3225598 -2 -2 -1 1612798 1612799 4838398 4838399 
+3225601 3225598 -2 -2 -1 1612798 1612799 4838398 4838399 
+6451200 2 depth 3 visited 1280 unchanged 0 extra 0
+reached 261273600
+261273600 5 depth 1 visited 15389375 unchanged 40 extra 0
+1306368000 7 depth 1 visited 285135557 unchanged 40 extra 0
+9144576000 5 depth 1 visited 15389375 unchanged 40 extra 0
+45722880000 7 depth 1 visited 285135557 unchanged 40 extra 0
+320060160000 5 depth 1 visited 15389375 unchanged 40 extra 0
+1600300800000 7 depth 1 visited 285135557 unchanged 40 extra 0
+forms 1859 directions 7384 moduli 1858
+passed 7098 failed 262 skipped 24 checked states 106175 max_k 135
+forms 41635 directions 66632 moduli 19037
+passed 66084 failed 422 skipped 126 checked states 21687552 max_k 729
+forms 130 directions 126 moduli 64
+passed 78 failed 0 skipped 48 checked states 46689127 max_k 675
+p7_3.in 133741 202271
+polynomials 133741 directions 202271 distinct moduli tested 57782
+progress 5000 checked states 5406292 open 1
+progress 10000 checked states 8967062 open 3
+progress 15000 checked states 12924460 open 6
+progress 20000 checked states 16306490 open 8
+progress 25000 checked states 17126743 open 8
+progress 30000 checked states 17584309 open 8
+progress 35000 checked states 17735277 open 8
+progress 40000 checked states 17882465 open 8
+progress 45000 checked states 18040973 open 8
+progress 50000 checked states 18125469 open 9
+progress 55000 checked states 18182565 open 9
+progress 60000 checked states 47738443 open 115
+progress 65000 checked states 82951659 open 257
+progress 70000 checked states 110711905 open 359
+progress 75000 checked states 138369487 open 498
+progress 80000 checked states 147140538 open 519
+progress 85000 checked states 152464100 open 527
+progress 90000 checked states 155495860 open 528
+progress 95000 checked states 158289361 open 529
+progress 100000 checked states 159770566 open 529
+progress 105000 checked states 160518891 open 530
+progress 110000 checked states 160860345 open 531
+progress 115000 checked states 161836177 open 531
+progress 120000 checked states 162343245 open 531
+progress 125000 checked states 162729555 open 531
+progress 130000 checked states 163163381 open 531
+progress 135000 checked states 163791675 open 531
+progress 140000 checked states 168994419 open 531
+progress 145000 checked states 172111791 open 533
+progress 150000 checked states 175464049 open 535
+progress 155000 checked states 177640117 open 535
+progress 160000 checked states 178012949 open 535
+progress 165000 checked states 178125131 open 535
+progress 170000 checked states 178190047 open 535
+progress 175000 checked states 179096645 open 540
+progress 180000 checked states 238378693 open 853
+progress 185000 checked states 284544456 open 1154
+progress 190000 checked states 308948370 open 1347
+progress 195000 checked states 308995166 open 1347
+progress 200000 checked states 309018912 open 1348
+passed 200923 failed 4 skipped 1344 checked states 309028766 max_k 175
+pairs 1316 passed 1182 open 134 tested 134722914 largest k 1071875
+targeted 66 122
+polynomials 122 directions 66 distinct moduli tested 64
+passed 62 failed 4 skipped 0 checked states 46270526 max_k 56
+pairs 92 passed 92 open 0 tested 1433554 largest k 4375
+Familles 40 trous 7
+p7_2.in 1859 formes, 7384 directions, 286 reports
+p7_4.in 41635 formes, 66632 directions, 548 reports
+more7_4.in 130 formes, 126 directions, 48 reports
+p7_3.in 133741 formes, 202271 directions, 1348 reports
+mix7.in 3396 formes, 1316 alignements, 134 reports
+proof7.in 122 formes, 66 directions, 4 reports
+Alignements encore nécessaires 2
+lastmix.in 3396 formes, 92 alignements, 0 reports
+Contrôle structurel terminé, sous réserve des rejets numériques.
+Seven interior zeros excluded.

@@ -1,0 +1,17 @@
+4 filtered-input=100 output=30 moduli=1
+12 filtered-input=74742 output=2204 moduli=3
+24 filtered-input=737912 output=51632 moduli=2
+48 filtered-input=27659836 output=31932 moduli=5
+rows=31932 pairs=189986976000 passed=254432489 output=1535
+720 filtered-input=67346916 output=297 moduli=12
+projected=103
+1440 filtered-input=99508 output=2736 moduli=3
+projected=103
+2880 filtered-input=1411800 output=1096 moduli=6
+projected=95
+5760 filtered-input=493024 output=607 moduli=8
+projected=72
+11520 filtered-input=198984 output=435 moduli=6
+projected=71
+23040 filtered-input=163828 output=332 moduli=6
+projected=70

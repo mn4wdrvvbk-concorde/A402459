@@ -1,0 +1,2 @@
+'Ternary.SimplePrime.obstruction' depends on axioms: [propext, Quot.sound]
+'Ternary.SimplePrime.obstruction_ternary' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+4 filtered-input=60 output=17 moduli=1
+12 filtered-input=14184 output=437 moduli=3
+24 filtered-input=56504 output=4224 moduli=2
+48 filtered-input=729668 output=1025 moduli=5
+240 filtered-input=262288050 output=235 moduli=11
+720 filtered-input=1016937 output=81 moduli=12
+1440 filtered-input=8612 output=344 moduli=3
+2880 filtered-input=48004 output=213 moduli=6
+projected=18

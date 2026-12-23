@@ -1,0 +1,9 @@
+other=8 zero=262 roots=262
+120 5 pairs 5385444175 after masks 5517889 unchanged 262
+seconds 5.33405
+other=0 zero=0 roots=8
+600 5 pairs 1171875000 after masks 18411812 unchanged 0
+seconds 1.10058
+other=0 zero=262 roots=262
+600 7 pairs 250024744788 after masks 287536077 unchanged 262
+seconds 29.6956

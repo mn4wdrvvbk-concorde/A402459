@@ -1,0 +1,64 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+A402459OddSix.lean
+'Ternary.OddSix.to_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.weight_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.to_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.weight_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.leading_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.to_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OddSix.restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Cubic.lean
+'Ternary.Cubic.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459OneHole.lean
+'Ternary.OneHole.stripped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.OneHole.three_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Four.lean
+A402459Jacobi.lean
+'Ternary.Jacobi.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Affine.lean
+'Ternary.Jacobi.Choice.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Orders.lean
+A402459Cycle.lean
+'Ternary.Orders.Cert.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Filter.lean
+'Ternary.Orders.filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459FilterA.lean
+'Ternary.Orders.validA3' depends on axioms: [propext]
+A402459FilterB.lean
+'Ternary.Orders.validB3' depends on axioms: [propext]
+A402459FilterC.lean
+'Ternary.Orders.validC3' depends on axioms: [propext]
+A402459FilterD.lean
+'Ternary.Orders.validD3' depends on axioms: [propext]
+A402459Split.lean
+'Ternary.Orders.excludeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Orders.remainB' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Valuations.lean
+'Ternary.Orders.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Join.lean
+'Ternary.Orders.excludeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Orders.excludeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Orders.excludeD'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Orders.remainA' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Quartic.lean
+'Ternary.Quartic.bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Order12.lean
+'Ternary.Quartic.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Tree.lean
+'Ternary.Quartic.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Twelve.lean
+'Ternary.Quartic.covers_e' depends on axioms: [propext]
+A402459Last.lean
+'Ternary.Orders.excludeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Extra.lean
+'Ternary.Four.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Tables.lean
+A402459Shape.lean
+'Ternary.Four.at_least_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Four.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Four.lower_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Six.lean
+'Ternary.Orders.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.Orders.at_least_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+A402459Session.lean
+'Ternary.six_and_three' depends on axioms: [propext, Classical.choice, Quot.sound]

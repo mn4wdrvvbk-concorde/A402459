@@ -1,0 +1,188 @@
+Step 1. Complete run of ten_sieve/reproduce.sh
+4 filtered-input=100 output=30 moduli=1
+12 filtered-input=74742 output=2204 moduli=3
+24 filtered-input=737912 output=51632 moduli=2
+48 filtered-input=27659836 output=31932 moduli=5
+rows=31932 pairs=189986976000 passed=254432489 output=1535
+720 filtered-input=67346916 output=297 moduli=12
+projected=103
+1440 filtered-input=99508 output=2736 moduli=3
+projected=103
+2880 filtered-input=1411800 output=1096 moduli=6
+projected=95
+5760 filtered-input=493024 output=607 moduli=8
+projected=72
+11520 filtered-input=198984 output=435 moduli=6
+projected=71
+23040 filtered-input=163828 output=332 moduli=6
+projected=70
+d=4200 p=3 max-tests=11 tried=788352 zero=70 next=14
+d=12600 p=3 max-tests=9 tried=152928 zero=0 next=0
+d=12600 p=3 max-tests=16 tried=788352 zero=70 next=14
+d=37800 p=3 max-tests=9 tried=152928 zero=0 next=0
+d=37800 p=3 max-tests=11 tried=788352 zero=70 next=14
+d=113400 p=3 max-tests=8 tried=152928 zero=0 next=0
+d=113400 p=3 max-tests=13 tried=788352 zero=70 next=14
+d=340200 p=3 max-tests=10 tried=152928 zero=0 next=0
+d=340200 p=3 max-tests=11 tried=788352 zero=70 next=14
+d=1020600 p=3 max-tests=7 tried=152928 zero=0 next=9
+d=3061800 p=3 max-tests=10 tried=341172 zero=0 next=0
+d=12600 p=2 max-tests=9 tried=20644 zero=70 next=89
+d=25200 p=2 max-tests=13 tried=22044 zero=0 next=12
+d=50400 p=2 max-tests=8 tried=4672 zero=0 next=0
+d=25200 p=2 max-tests=13 tried=20644 zero=70 next=89
+d=50400 p=2 max-tests=8 tried=22044 zero=0 next=12
+d=100800 p=2 max-tests=6 tried=4672 zero=0 next=0
+d=50400 p=2 max-tests=9 tried=20644 zero=70 next=89
+d=100800 p=2 max-tests=7 tried=22044 zero=0 next=12
+d=201600 p=2 max-tests=6 tried=4672 zero=0 next=0
+d=100800 p=2 max-tests=10 tried=20644 zero=70 next=89
+d=201600 p=2 max-tests=8 tried=22044 zero=0 next=12
+d=403200 p=2 max-tests=7 tried=4672 zero=0 next=0
+d=201600 p=2 max-tests=9 tried=20644 zero=70 next=90
+d=403200 p=2 max-tests=8 tried=22812 zero=0 next=18
+d=806400 p=2 max-tests=7 tried=6720 zero=0 next=0
+d=403200 p=2 max-tests=8 tried=20644 zero=70 next=89
+d=806400 p=2 max-tests=10 tried=22044 zero=0 next=12
+d=1612800 p=2 max-tests=7 tried=4672 zero=0 next=0
+d=806400 p=2 max-tests=10 tried=20644 zero=70 next=96
+d=1612800 p=2 max-tests=7 tried=25020 zero=0 next=69
+d=3225600 p=2 max-tests=7 tried=19120 zero=0 next=0
+d=1612800 p=2 max-tests=7 tried=20644 zero=70 next=90
+d=3225600 p=2 max-tests=8 tried=23068 zero=0 next=12
+d=6451200 p=2 max-tests=6 tried=4672 zero=0 next=0
+certified 3-adic modulus 1020600; 2-adic modulus 3225600; lcm 261273600
+d=120 p=5 max-tests=14 tried=95158375 zero=70 extra=0
+d=600 p=7 max-tests=17 tried=2420435066 zero=70 extra=0
+d=261273600 p=5 max-tests=14 tried=95158375 zero=70 extra=0
+d=1306368000 p=7 max-tests=16 tried=2420435066 zero=70 extra=0
+d=9144576000 p=5 max-tests=16 tried=95158375 zero=70 extra=0
+d=45722880000 p=7 max-tests=16 tried=2420435066 zero=70 extra=0
+d=320060160000 p=5 max-tests=17 tried=95158375 zero=70 extra=0
+d=1600300800000 p=7 max-tests=15 tried=2420435066 zero=70 extra=0
+end 11202105600000 8
+
+Step 2. Separate complete run of ten/replay.py
+Binary direction checks
+directions 20574 failed 496 skipped 6 checked states 28277193 max_k 343
+directions 163276 failed 1701 skipped 142 checked states 39852655 max_k 315
+122 194
+directions 122 failed 0 skipped 0 checked states 29211022 max_k 343
+Ternary direction checks
+polynomials 108923 directions 175312 distinct moduli tested 34825
+progress 5000 checked states 1114950 open 1
+progress 10000 checked states 2245943 open 1
+progress 15000 checked states 3261176 open 1
+progress 20000 checked states 4331575 open 1
+progress 25000 checked states 5256549 open 1
+progress 30000 checked states 5691710 open 1
+progress 35000 checked states 6013961 open 1
+progress 40000 checked states 6340188 open 1
+progress 45000 checked states 6633718 open 1
+progress 50000 checked states 6935418 open 1
+progress 55000 checked states 7164756 open 1
+progress 60000 checked states 7384556 open 1
+progress 65000 checked states 7617426 open 1
+progress 70000 checked states 7766581 open 3
+progress 75000 checked states 7819264 open 7
+progress 80000 checked states 8034862 open 7
+progress 85000 checked states 8544572 open 7
+progress 90000 checked states 8792564 open 7
+progress 95000 checked states 8852397 open 8
+progress 100000 checked states 9003048 open 9
+progress 105000 checked states 9085134 open 11
+progress 110000 checked states 9370635 open 14
+progress 115000 checked states 9590088 open 17
+progress 120000 checked states 9730738 open 23
+progress 125000 checked states 9784715 open 23
+progress 130000 checked states 9917001 open 23
+progress 135000 checked states 10133674 open 24
+progress 140000 checked states 10420200 open 24
+progress 145000 checked states 10530526 open 31
+progress 150000 checked states 10764052 open 38
+progress 155000 checked states 14342356 open 38
+progress 160000 checked states 14391076 open 42
+progress 165000 checked states 14463439 open 52
+progress 170000 checked states 15306674 open 52
+progress 175000 checked states 16412588 open 52
+passed 175260 failed 40 skipped 12 checked states 16452918 max_k 343
+pairs 5125 passed 5097 open 28 tested 21667118 largest k 42875
+24 107942480
+rectangles 24 states 107942480 largest_k 60025
+Refinement to order 9
+order 9 28 40500 43740
+order 9 30 19710 24300
+order 9 32 22167 32400
+order 9 50 33504 32400
+order 9 51 5865 7560
+order 9 52 18954 25380
+Finishing family 50 with a separate long-orbit checker
+Finishing family 28 with a separate long-orbit checker
+polynomials 18954 directions 25380 distinct moduli tested 3033
+progress 5000 checked states 831895 open 3
+progress 10000 checked states 1944715 open 22
+progress 15000 checked states 2670271 open 39
+progress 20000 checked states 3794061 open 67
+progress 25000 checked states 4002117 open 72
+passed 25308 failed 0 skipped 72 checked states 4002117 max_k 35
+polynomials 69 directions 72 distinct moduli tested 12
+polynomials 33504 directions 32400 distinct moduli tested 5533
+polynomials 40500 directions 43740 distinct moduli tested 6716
+progress 5000 checked states 24974932 open 96
+progress 5000 checked states 29086263 open 193
+progress 10000 checked states 49010212 open 438
+progress 10000 checked states 57928040 open 402
+progress 15000 checked states 69738424 open 708
+progress 15000 checked states 77266654 open 698
+progress 20000 checked states 77615120 open 806
+progress 25000 checked states 83914856 open 1150
+progress 20000 checked states 99178391 open 936
+progress 30000 checked states 91283850 open 1461
+progress 35000 checked states 99323226 open 1588
+progress 25000 checked states 117100531 open 1175
+progress 40000 checked states 106369550 open 1924
+passed 41556 failed 0 skipped 2184 checked states 110794848 max_k 80
+40500 normes et 43740 directions de la famille 28 contrôlées.
+progress 30000 checked states 129333371 open 1420
+q28.in 432 853323060
+s28.in 6 1583274
+passed 30852 failed 0 skipped 1548 checked states 136026699 max_k 100
+33504 normes et 32400 directions de la famille 50 contrôlées.
+q50.in 726 1715600556
+s50.in 6 1925052
+passed 72 failed 0 skipped 0 checked states 150463257 max_k 80
+order 9 verified for family 52
+polynomials 5865 directions 7560 distinct moduli tested 956
+progress 5000 checked states 1068917 open 17
+passed 7536 failed 0 skipped 24 checked states 1227945 max_k 35
+polynomials 27 directions 24 distinct moduli tested 5
+q 432 853323060
+s 6 1583274
+Famille 28, ordre 9, m >= 6, 438 polynômes, 854906334 états, 2184 directions couvertes.
+order 9 verified for family 28
+polynomials 22167 directions 32400 distinct moduli tested 3478
+progress 5000 checked states 983451 open 0
+progress 10000 checked states 1351834 open 0
+progress 15000 checked states 1824436 open 0
+progress 20000 checked states 1938638 open 3
+progress 25000 checked states 2129346 open 6
+progress 30000 checked states 2206272 open 6
+passed 32394 failed 0 skipped 6 checked states 2239152 max_k 35
+polynomials 12 directions 6 distinct moduli tested 2
+passed 6 failed 0 skipped 0 checked states 47598138 max_k 64
+order 9 verified for family 32
+polynomials 19710 directions 24300 distinct moduli tested 3157
+progress 5000 checked states 1705510 open 0
+progress 10000 checked states 2073042 open 0
+progress 15000 checked states 2312202 open 0
+progress 20000 checked states 2400646 open 0
+passed 24300 failed 0 skipped 0 checked states 2443260 max_k 49
+order 9 verified for family 30
+passed 24 failed 0 skipped 0 checked states 99234993 max_k 64
+order 9 verified for family 51
+q 726 1715600556
+s 6 1925052
+Famille 50, ordre 9, m >= 6, 732 polynômes, 1717525608 états, 1548 directions couvertes.
+order 9 verified for family 50
+All order-9 checks passed.
+All ten-term direction checks passed.

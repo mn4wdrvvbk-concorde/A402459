@@ -1,0 +1,9 @@
+d=120 p=5 max-tests=14 tried=95158375 zero=70 extra=0
+d=600 p=7 max-tests=17 tried=2420435066 zero=70 extra=0
+d=261273600 p=5 max-tests=14 tried=95158375 zero=70 extra=0
+d=1306368000 p=7 max-tests=16 tried=2420435066 zero=70 extra=0
+d=9144576000 p=5 max-tests=16 tried=95158375 zero=70 extra=0
+d=45722880000 p=7 max-tests=16 tried=2420435066 zero=70 extra=0
+d=320060160000 p=5 max-tests=17 tried=95158375 zero=70 extra=0
+d=1600300800000 p=7 max-tests=15 tried=2420435066 zero=70 extra=0
+end 11202105600000 8

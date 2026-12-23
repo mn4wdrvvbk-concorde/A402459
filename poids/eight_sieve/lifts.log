@@ -1,0 +1,13 @@
+d=120 p=5 max-tests=11 tried=1432550 zero=18 extra=0
+d=600 p=7 max-tests=15 tried=18919208 zero=18 extra=0
+d=4200 p=11 max-tests=18 tried=635501196 zero=18 extra=0
+d=46200 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=231000 p=7 max-tests=13 tried=18919208 zero=18 extra=0
+d=1617000 p=11 max-tests=16 tried=635501196 zero=18 extra=0
+d=17787000 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=88935000 p=7 max-tests=14 tried=18919208 zero=18 extra=0
+d=622545000 p=11 max-tests=15 tried=635501196 zero=18 extra=0
+d=6847995000 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=34239975000 p=7 max-tests=14 tried=18919208 zero=18 extra=0
+d=239679825000 p=11 max-tests=16 tried=635501196 zero=18 extra=0
+end 2636478075000 12

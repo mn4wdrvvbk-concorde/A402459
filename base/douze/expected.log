@@ -1,0 +1,7 @@
+240 input=37222
+240 -> 720 tests=17 pairs=16816611258 survivors=965
+720 -> 2160 tests=25 pairs=72056439 survivors=775
+2160 -> 4320 tests=9 pairs=718844 survivors=2969
+4320 -> 8640 tests=14 pairs=3321460 survivors=1017
+8640 -> 17280 tests=15 pairs=988136 survivors=1429
+17280 -> 34560 tests=8 pairs=1403148 survivors=2051

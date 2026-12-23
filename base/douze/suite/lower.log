@@ -1,0 +1,43 @@
+other=8 zero=262 roots=262
+120 5 pairs 5385444175 after masks 5517889 unchanged 262
+seconds 4.72455
+other=0 zero=0 roots=8
+600 5 pairs 1171875000 after masks 18411812 unchanged 0
+seconds 0.909222
+other=0 zero=262 roots=262
+600 7 pairs 250024744788 after masks 287536077 unchanged 262
+seconds 29.2929
+4200 3 depth 1 visited 13747149 unchanged 262 extra 47
+12600 3 depth 2 visited 2898153 unchanged 0 extra 0
+12600 3 depth 1 visited 13747149 unchanged 262 extra 47
+37800 3 depth 2 visited 2898153 unchanged 0 extra 0
+37800 3 depth 1 visited 13747149 unchanged 262 extra 47
+113400 3 depth 2 visited 2898153 unchanged 0 extra 0
+113400 3 depth 1 visited 13747149 unchanged 262 extra 47
+340200 3 depth 2 visited 2898153 unchanged 0 extra 0
+12600 2 depth 1 visited 194128 unchanged 262 extra 301
+25200 2 depth 2 visited 204080 unchanged 0 extra 47
+50400 2 depth 3 visited 46080 unchanged 0 extra 0
+25200 2 depth 1 visited 194128 unchanged 262 extra 301
+50400 2 depth 2 visited 204080 unchanged 0 extra 47
+100800 2 depth 3 visited 46080 unchanged 0 extra 0
+50400 2 depth 1 visited 194128 unchanged 262 extra 301
+100800 2 depth 2 visited 204080 unchanged 0 extra 47
+201600 2 depth 3 visited 46080 unchanged 0 extra 0
+100800 2 depth 1 visited 194128 unchanged 262 extra 301
+201600 2 depth 2 visited 204080 unchanged 0 extra 49
+403200 2 depth 3 visited 49536 unchanged 0 extra 0
+201600 2 depth 1 visited 194128 unchanged 262 extra 309
+403200 2 depth 2 visited 215152 unchanged 0 extra 67
+806400 2 depth 3 visited 60000 unchanged 0 extra 0
+403200 2 depth 1 visited 194128 unchanged 262 extra 301
+806400 2 depth 2 visited 204080 unchanged 0 extra 47
+1612800 2 depth 3 visited 46080 unchanged 0 extra 1
+2419202 403198 403199 806400 1209602 1612801 1612801 2015998 2015998 2015999 2016002 2822400 
+3225600 2 depth 4 visited 2304 unchanged 0 extra 0
+806400 2 depth 1 visited 194128 unchanged 262 extra 330
+1612800 2 depth 2 visited 233852 unchanged 0 extra 242
+3225600 2 depth 3 visited 200564 unchanged 0 extra 1
+3225596 806398 806398 2419194 2419194 3225596 3225597 3225597 4031998 4031998 5644794 5644794 
+6451200 2 depth 4 visited 972 unchanged 0 extra 0
+The 262 representatives are necessary modulo 43545600.

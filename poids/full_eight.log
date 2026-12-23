@@ -1,0 +1,62 @@
+4 filtered-input=60 output=17 moduli=1
+12 filtered-input=14184 output=437 moduli=3
+24 filtered-input=56504 output=4224 moduli=2
+48 filtered-input=729668 output=1025 moduli=5
+240 filtered-input=262288050 output=235 moduli=11
+720 filtered-input=1016937 output=81 moduli=12
+1440 filtered-input=8612 output=344 moduli=3
+2880 filtered-input=48004 output=213 moduli=6
+projected=18
+d=120 p=5 max-tests=11 tried=1432550 zero=18 extra=0
+d=600 p=7 max-tests=15 tried=18919208 zero=18 extra=0
+d=4200 p=11 max-tests=18 tried=635501196 zero=18 extra=0
+d=46200 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=231000 p=7 max-tests=13 tried=18919208 zero=18 extra=0
+d=1617000 p=11 max-tests=16 tried=635501196 zero=18 extra=0
+d=17787000 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=88935000 p=7 max-tests=14 tried=18919208 zero=18 extra=0
+d=622545000 p=11 max-tests=15 tried=635501196 zero=18 extra=0
+d=6847995000 p=5 max-tests=12 tried=1432550 zero=18 extra=0
+d=34239975000 p=7 max-tests=14 tried=18919208 zero=18 extra=0
+d=239679825000 p=11 max-tests=16 tried=635501196 zero=18 extra=0
+end 2636478075000 12
+d=4200 p=3 max-tests=11 tried=31140 zero=18 next=5
+d=12600 p=3 max-tests=6 tried=9720 zero=0 next=0
+d=12600 p=3 max-tests=13 tried=31140 zero=18 next=5
+d=37800 p=3 max-tests=8 tried=9720 zero=0 next=0
+d=37800 p=3 max-tests=10 tried=31140 zero=18 next=5
+d=113400 p=3 max-tests=6 tried=9720 zero=0 next=0
+d=113400 p=3 max-tests=13 tried=31140 zero=18 next=5
+d=340200 p=3 max-tests=6 tried=9720 zero=0 next=0
+d=340200 p=3 max-tests=9 tried=31140 zero=18 next=5
+d=1020600 p=3 max-tests=7 tried=9720 zero=0 next=0
+d=12600 p=2 max-tests=8 tried=1680 zero=18 next=30
+d=25200 p=2 max-tests=13 tried=2580 zero=0 next=2
+d=50400 p=2 max-tests=5 tried=384 zero=0 next=0
+d=25200 p=2 max-tests=13 tried=1680 zero=18 next=30
+d=50400 p=2 max-tests=7 tried=2580 zero=0 next=2
+d=100800 p=2 max-tests=5 tried=384 zero=0 next=0
+d=50400 p=2 max-tests=8 tried=1680 zero=18 next=30
+d=100800 p=2 max-tests=6 tried=2580 zero=0 next=2
+d=201600 p=2 max-tests=5 tried=384 zero=0 next=0
+d=100800 p=2 max-tests=7 tried=1680 zero=18 next=30
+d=201600 p=2 max-tests=5 tried=2580 zero=0 next=2
+d=403200 p=2 max-tests=4 tried=384 zero=0 next=0
+d=201600 p=2 max-tests=6 tried=1680 zero=18 next=30
+d=403200 p=2 max-tests=8 tried=2580 zero=0 next=3
+d=806400 p=2 max-tests=5 tried=576 zero=0 next=0
+d=403200 p=2 max-tests=8 tried=1680 zero=18 next=30
+d=806400 p=2 max-tests=10 tried=2580 zero=0 next=2
+d=1612800 p=2 max-tests=7 tried=384 zero=0 next=0
+d=806400 p=2 max-tests=10 tried=1680 zero=18 next=31
+d=1612800 p=2 max-tests=7 tried=2772 zero=0 next=25
+d=3225600 p=2 max-tests=6 tried=2272 zero=0 next=0
+d=1612800 p=2 max-tests=7 tried=1680 zero=18 next=30
+d=3225600 p=2 max-tests=8 tried=2580 zero=0 next=2
+d=6451200 p=2 max-tests=6 tried=384 zero=0 next=0
+certified 3-adic modulus 1020600; 2-adic modulus 3225600; lcm 261273600
+3 32878 31122
+passed 31103 failed 14 skipped 5 checked states 28168070 max_k 77
+9 21195 24984
+passed 24858 failed 0 skipped 126 checked states 122713183 max_k 55
+31122 cubic directions, 19 refinements, 24984 ninth-order directions, 126 deferred. All covered by 72 long runs (1151100972 tests at m >= 6).

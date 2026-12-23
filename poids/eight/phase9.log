@@ -1,0 +1,6 @@
+polynomials 21195 directions 24984 distinct moduli tested 3390
+progress 5000 checked states 817169 open 0
+progress 10000 checked states 28139577 open 9
+progress 15000 checked states 111217970 open 96
+progress 20000 checked states 121562834 open 105
+passed 24858 failed 0 skipped 126 checked states 122713183 max_k 55

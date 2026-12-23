@@ -1,0 +1,6 @@
+all_pairs=189986976000 canonical_pairs=176444049375 validated_output=1535
+sample_rows=14 canonical_lifts=66375000 accepted=4
+p=2 lifts=20644
+p=3 lifts=788352
+p=5 lifts=95158375
+p=7 lifts=2420435066
