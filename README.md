@@ -1,6 +1,12 @@
-# Partial results on OEIS A402459 — Necessary conditions for odd-length ternary squares
+# Partial results on OEIS A402459 — Ternary squares, runs of ones and digit counts
 
 **23 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
+
+**[Companion note on runs of ones and carries](carries/README.md)**
+
+A [Lean proof](carries/equal/TwoEqualRuns.lean) rules out every ternary square of the form $1^a0^b1^a0^s$ with $a,b>0$ and $s\ge 0$. The exponents denote repetitions. For a candidate with [exactly two runs of ones of any lengths](carries/runs/README.md), a separate computation shows that an odd length must exceed $10^{100}$. The [reduction submitted to Left to Solve](https://github.com/lefttosolve2/open-math-agents/pull/344065) leaves three arithmetic statements open.
+
+## Digit counts at odd lengths
 
 If a positive square with an odd number of ternary digits has only digits 0 and 1, and adding one to every digit gives another square, how many ones and interior zeros must it have?
 
@@ -97,6 +103,7 @@ Use a fresh copy for each long replay, since some programs regenerate files. The
 | Check | Command from the repository root |
 |---|---|
 | File integrity, counts, projections, short checks, Lean table regeneration | `sh verify.sh` |
+| Two runs and outer gaps in the companion note | `sh carries/replay.sh` |
 | Full weight replays | Follow [the weight instructions](poids/README.md) |
 | Seven missing terms | `sh base/calcul/seven.sh` |
 | Nine missing terms and finite scan | `sh base/calcul/nine.sh` then `sh neuf/finite.sh` |
