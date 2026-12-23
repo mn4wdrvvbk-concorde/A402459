@@ -1,0 +1,118 @@
+low 66 parity 0 count 12864691
+low 66 parity 1 count 12861622
+prefix 1 parity 0 count 1
+prefix 2 parity 0 count 1
+prefix 3 parity 0 count 1
+prefix 4 parity 0 count 1
+prefix 5 parity 0 count 1
+prefix 6 parity 0 count 1
+prefix 7 parity 0 count 1
+prefix 8 parity 0 count 2
+prefix 9 parity 0 count 2
+prefix 10 parity 0 count 3
+prefix 11 parity 0 count 3
+prefix 12 parity 0 count 3
+prefix 13 parity 0 count 3
+prefix 14 parity 0 count 5
+prefix 15 parity 0 count 7
+prefix 16 parity 0 count 11
+prefix 17 parity 0 count 13
+prefix 18 parity 0 count 19
+prefix 19 parity 0 count 23
+prefix 20 parity 0 count 31
+prefix 21 parity 0 count 42
+prefix 22 parity 0 count 55
+prefix 23 parity 0 count 72
+prefix 24 parity 0 count 97
+prefix 25 parity 0 count 131
+prefix 26 parity 0 count 177
+prefix 27 parity 0 count 240
+prefix 28 parity 0 count 319
+prefix 29 parity 0 count 422
+prefix 30 parity 0 count 579
+prefix 31 parity 0 count 785
+prefix 32 parity 0 count 1041
+prefix 33 parity 0 count 1402
+prefix 34 parity 0 count 1882
+prefix 35 parity 0 count 2490
+prefix 36 parity 0 count 3293
+prefix 37 parity 0 count 4396 n 204 hits 0
+prefix 38 parity 0 count 5855 n 206 hits 0
+prefix 39 parity 0 count 7771 n 208 hits 0
+prefix 40 parity 0 count 10415 n 210 hits 0
+prefix 41 parity 0 count 13919 n 212 hits 0
+prefix 42 parity 0 count 18656 n 214 hits 0
+prefix 43 parity 0 count 24767 n 216 hits 0
+prefix 44 parity 0 count 33012 n 218 hits 0
+prefix 45 parity 0 count 44017 n 220 hits 0
+prefix 46 parity 0 count 58821 n 222 hits 0
+prefix 47 parity 0 count 78502 n 224 hits 0
+prefix 48 parity 0 count 104658 n 226 hits 0
+prefix 49 parity 0 count 139399 n 228 hits 0
+prefix 50 parity 0 count 186059 n 230 hits 0
+prefix 51 parity 0 count 248198 n 232 hits 0
+prefix 52 parity 0 count 330973 n 234 hits 0
+prefix 53 parity 0 count 441013 n 236 hits 0
+prefix 54 parity 0 count 587896 n 238 hits 0
+prefix 55 parity 0 count 783571 n 240 hits 0
+prefix 56 parity 0 count 1044448 n 242 hits 0
+prefix 57 parity 0 count 1392220 n 244 hits 0
+prefix 58 parity 0 count 1855635 n 246 hits 0
+prefix 1 parity 1 count 1
+prefix 2 parity 1 count 2
+prefix 3 parity 1 count 3
+prefix 4 parity 1 count 4
+prefix 5 parity 1 count 5
+prefix 6 parity 1 count 8
+prefix 7 parity 1 count 10
+prefix 8 parity 1 count 14
+prefix 9 parity 1 count 19
+prefix 10 parity 1 count 24
+prefix 11 parity 1 count 34
+prefix 12 parity 1 count 43
+prefix 13 parity 1 count 58
+prefix 14 parity 1 count 72
+prefix 15 parity 1 count 102
+prefix 16 parity 1 count 135
+prefix 17 parity 1 count 181
+prefix 18 parity 1 count 243
+prefix 19 parity 1 count 332
+prefix 20 parity 1 count 444
+prefix 21 parity 1 count 584
+prefix 22 parity 1 count 779
+prefix 23 parity 1 count 1057
+prefix 24 parity 1 count 1387
+prefix 25 parity 1 count 1885
+prefix 26 parity 1 count 2525
+prefix 27 parity 1 count 3379
+prefix 28 parity 1 count 4490
+prefix 29 parity 1 count 6034
+prefix 30 parity 1 count 8066
+prefix 31 parity 1 count 10773
+prefix 32 parity 1 count 14291
+prefix 33 parity 1 count 19066
+prefix 34 parity 1 count 25346
+prefix 35 parity 1 count 33663
+prefix 36 parity 1 count 45017
+prefix 37 parity 1 count 59913 n 203 hits 0
+prefix 38 parity 1 count 80037 n 205 hits 0
+prefix 39 parity 1 count 106591 n 207 hits 0
+prefix 40 parity 1 count 142042 n 209 hits 0
+prefix 41 parity 1 count 189523 n 211 hits 0
+prefix 42 parity 1 count 252565 n 213 hits 0
+prefix 43 parity 1 count 337019 n 215 hits 0
+prefix 44 parity 1 count 449251 n 217 hits 0
+prefix 45 parity 1 count 599348 n 219 hits 0
+prefix 46 parity 1 count 798470 n 221 hits 0
+prefix 47 parity 1 count 1064745 n 223 hits 0
+prefix 48 parity 1 count 1419679 n 225 hits 0
+prefix 49 parity 1 count 1892114 n 227 hits 0
+prefix 50 parity 1 count 2523275 n 229 hits 0
+prefix 51 parity 1 count 3363382 n 231 hits 0
+prefix 52 parity 1 count 4484349 n 233 hits 0
+prefix 53 parity 1 count 5979238 n 235 hits 0
+prefix 54 parity 1 count 7971740 n 237 hits 0
+prefix 55 parity 1 count 10627916 n 239 hits 0
+prefix 56 parity 1 count 14166875 n 241 hits 0
+prefix 57 parity 1 count 18890129 n 243 hits 0
+prefix 58 parity 1 count 25184252 n 245 hits 0

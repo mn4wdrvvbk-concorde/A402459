@@ -1,0 +1,4 @@
+TwoBlocks.two_blocks {r δ : ℕ} (hr : 3 ≤ r) (hu : δ % 3 ≠ 0) (hd : TwoBlocks.Legal (2 * r) (2 * δ + 4 * 3 ^ r))
+  (hs : TwoBlocks.Legal (2 * r) (δ ^ 2)) :
+  δ % 3 ^ r = 2 ∧ ∃ b, (b = 0 ∨ b = 10 ∨ b = 12) ∧ 4 * δ % (3 ^ r) ^ 2 = 8 + b * 3 ^ r
+'TwoBlocks.two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

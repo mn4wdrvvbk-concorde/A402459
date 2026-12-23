@@ -2,6 +2,10 @@
 
 **23 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
 
+**[Small carries and two Lean lemmas](small-carries/README.md)** · [Résumé français](small-carries/README.fr.md)
+
+For the carry defined by the half-length split, the new computation excludes odd lengths through 721 and even lengths through 880 when the carry is at most 19. The even zero-carry check reaches 900. These are restricted ranges. The general conjecture remains open. See [prior work and overlaps](small-carries/PRIOR.md).
+
 **[Companion note on runs of ones and carries](carries/README.md)**
 
 A [Lean proof](carries/equal/TwoEqualRuns.lean) rules out every ternary square of the form $1^a0^b1^a0^s$ with $a,b>0$ and $s\ge 0$. The exponents denote repetitions. For a candidate with [exactly two runs of ones of any lengths](carries/runs/README.md), a separate computation shows that an odd length must exceed $10^{100}$. The [reduction submitted to Left to Solve](https://github.com/lefttosolve2/open-math-agents/pull/344065) leaves three arithmetic statements open.
