@@ -1,6 +1,10 @@
 # Partial results on OEIS A402459 — Ternary squares, runs of ones and digit counts
 
-**23 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
+**25 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
+
+**[Growth of ternary suffixes and digit-only enumeration](digit-bound/README.md)** · [Résumé français](digit-bound/README.fr.md)
+
+For the two R3.H2 digit conditions, at most $(707/500)^m$ suffixes survive at every depth $m \ge 5$. The ten full-digit candidates previously found through half-length 146 are the complete list through 178. The computer-assisted proof and enumeration are available for review.
 
 **[Zero carry, block gcds and prime-power half-lengths](zero-carry/README.md)** · [Résumé français](zero-carry/README.fr.md) · [Prior work](zero-carry/PRIOR.md)
 
