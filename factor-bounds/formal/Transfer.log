@@ -1,0 +1,4 @@
+Tower.transfer {j t g h u : ℕ} (hj : 1 ≤ j) (ht : j ≤ t) (he : g * h = Tower.D 3 t) (hu : u + g + h = 3 ^ 3 ^ t) :
+  ∃ a b,
+    a * b = Tower.D 3 j ∧ a ∣ g ∧ b ∣ h ∧ a ≡ g [MOD 3 ^ (j + 1)] ∧ b ≡ h [MOD 3 ^ (j + 1)] ∧ 3 ^ (j + 2) ∣ u + a + b
+'Tower.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

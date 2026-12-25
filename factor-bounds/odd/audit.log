@@ -1,0 +1,6 @@
+even [[0, 2, 4], [0, 1, 8, 12]]
+odd [[3, 4], [7, 9, 12, 13, 15]]
+L 731 rows 5 matches, recovered, legal, solutions [225349, 62755, 0, 0]
+L 733 rows 2 matches, recovered, legal, solutions [43929, 3888, 0, 0]
+L 739 rows 5 matches, recovered, legal, solutions [1502744, 290407, 0, 0]
+L 751 rows 5 matches, recovered, legal, solutions [940199, 151975, 0, 0]

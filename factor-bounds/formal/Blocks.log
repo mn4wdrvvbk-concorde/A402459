@@ -1,0 +1,8 @@
+Tower.blocks {l j t g h : ℕ} (hl : Nat.Prime l) (ho : l % 2 = 1) (ht : j ≤ t) (he : g * h = Tower.D l t) :
+  ∃ a b,
+    a * b = Tower.D l j ∧
+      a ∣ g ∧
+        b ∣ h ∧
+          Tower.upper4 (Tower.base l j) a b ≡ Tower.upper4 (Tower.base l t) g h [ZMOD ↑l ^ (j + 2)] ∧
+            Tower.lower4 (Tower.base l j) a b ≡ Tower.lower4 (Tower.base l t) g h [ZMOD ↑l ^ (j + 2)]
+'Tower.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

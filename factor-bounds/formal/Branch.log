@@ -1,0 +1,8 @@
+Tower.branch {j t T u x : ℕ} (hj : 1 ≤ j) (ht : j ≤ t) (hT : T = 3 ^ 3 ^ t) (hu : 0 < u) (hs : u < T)
+  (he : 2 * x ^ 2 + 4 * u * T = T ^ 2 + 2 * u ^ 2 + 1) :
+  ∃ a b,
+    a * b = Tower.D 3 j ∧
+      2 * a ∣ T - u - x ∧
+        2 * b ∣ T - u + x ∧
+          2 * a ≡ T - u - x [MOD 3 ^ (j + 1)] ∧ 2 * b ≡ T - u + x [MOD 3 ^ (j + 1)] ∧ 3 ^ (j + 2) ∣ u + a + b
+'Tower.branch' depends on axioms: [propext, Classical.choice, Quot.sound]

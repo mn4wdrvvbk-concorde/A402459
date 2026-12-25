@@ -1,0 +1,3 @@
+Tower.descend {l j t g h : ℕ} (hl : Nat.Prime l) (ho : l % 2 = 1) (hj : j ≤ t) (he : g * h = Tower.D l t) :
+  ∃ a b, a * b = Tower.D l j ∧ a ∣ g ∧ b ∣ h ∧ a ≡ g [MOD l ^ (j + 1)] ∧ b ≡ h [MOD l ^ (j + 1)]
+'Tower.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

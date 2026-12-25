@@ -1,0 +1,3 @@
+'Window.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.split' depends on axioms: [propext, Classical.choice, Quot.sound]

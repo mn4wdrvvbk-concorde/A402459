@@ -1,0 +1,4 @@
+Tower.composite {t T u g h : ℕ} (ht : 3 ≤ t) (hT : T = 3 ^ 3 ^ t) (hu : 0 < u)
+  (hr : u % 729 = 20 ∨ u % 729 = 142 ∨ u % 729 = 412) (he : u + g + h = T) (hp : g * h = Tower.D 3 t) :
+  ¬Nat.Prime (2 * u ^ 2 - 1)
+'Tower.composite' depends on axioms: [propext, Classical.choice, Quot.sound]

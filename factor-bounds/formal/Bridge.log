@@ -1,0 +1,5 @@
+Window.bridge {n u x : ℕ} (hn : 2 ≤ n) (hu : 0 < u) (ht : 10 * u < 3 ^ n) (hx : 3 ∣ x) (hs : u ^ 2 < 3 ^ n)
+  (hl : 3 ^ n ≤ 2 * u ^ 2 + 1) (ha : Window.legal (2 * u - 1)) (hb : Window.legal (3 ^ n - 1 - u ^ 2))
+  (eq : 2 * x ^ 2 + 4 * u * 3 ^ n = (3 ^ n) ^ 2 + 2 * u ^ 2 + 1) :
+  Window.legal (x ^ 2) ∧ 3 ^ (2 * n) ≤ 3 * x ^ 2 ∧ x ^ 2 < 3 ^ (2 * n) ∧ (3 ^ n - u) ^ 2 = x ^ 2 + (3 ^ (2 * n) - 1) / 2
+'Window.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

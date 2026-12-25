@@ -2,13 +2,17 @@
 
 **25 December 2026 · [mn4wdrvvbk-concorde](https://github.com/mn4wdrvvbk-concorde) · AI-assisted research note for review**
 
+**[Factor bounds, Lean descent and finite coverage](factor-bounds/README.md)** · [Résumé français](factor-bounds/README.fr.md) · [Prior work](factor-bounds/PRIOR.md)
+
+The unrestricted search covers all lengths through 730 and 488 further lengths. In R3.H2 the only gap through length 1800 is 1678. Lean verifies compositeness of $2u^2-1$ for half-lengths $3^t$ with $t$ at least 3. The problem remains open.
+
 **[Growth of ternary suffixes and digit-only enumeration](digit-bound/README.md)** · [Résumé français](digit-bound/README.fr.md)
 
 For the two R3.H2 digit conditions, at most $(707/500)^m$ suffixes survive at every depth $m \ge 5$. The ten full-digit candidates previously found through half-length 146 are the complete list through 178. The computer-assisted proof and enumeration are available for review.
 
 **[Zero carry, block gcds and prime-power half-lengths](zero-carry/README.md)** · [Résumé français](zero-carry/README.fr.md) · [Prior work](zero-carry/PRIOR.md)
 
-For the even zero-carry case R3.H2, the computation now reaches 1,036 ternary digits. Separate Lean proofs constrain both blocks at arbitrary lengths and give stronger congruences for odd prime-power half-lengths. The conjecture remains open.
+For the even zero-carry case R3.H2, the preceding computation reached 1,036 ternary digits. Separate Lean proofs constrain both blocks at arbitrary lengths and give stronger congruences for odd prime-power half-lengths. The conjecture remains open.
 
 **[Small carries and two Lean lemmas](small-carries/README.md)** · [Résumé français](small-carries/README.fr.md)
 
